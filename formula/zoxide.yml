@@ -1,0 +1,5 @@
+summary: A shell extension to navigate your filesystem faster
+webpage: https://github.com/ajeetdsouza/zoxide
+version: 0.10.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/zoxide-0.10.0-openbsd-7.9-amd64.release.tar.xz
+bin-sha: cf127e6648e69afcaa3bdc55a0fb32d1d26c1dfbe700f54cb13caa5ebe196ba3

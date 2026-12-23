@@ -1,0 +1,5 @@
+summary: Utility for directing compilation
+webpage: https://www.gnu.org/software/make
+version: 4.4.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/gmake-4.4.1-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 9fdfe389fc54035594414869cedf1bdf7d7068a4032586225e8cd3a3a5d02d6f

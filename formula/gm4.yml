@@ -1,0 +1,5 @@
+summary: Macro processing language
+webpage: https://www.gnu.org/software/m4
+version: 1.4.21
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/gm4-1.4.21-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 92ee00430ee4f4618845c1ccae0dc7cbf700f9cd05280d1c407d2c7b8f27d529
