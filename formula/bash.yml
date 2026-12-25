@@ -1,5 +1,5 @@
 summary: Bourne-Again SHell, a UNIX command interpreter
 webpage: https://www.gnu.org/software/bash
 version: 5.3.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/bash-5.3.20-openbsd-7.9-amd64.release.tar.xz
-bin-sha: 6ef87ec6d91e07edcfd97f2d36bea39e8f95d45f1a015e561d1258dce086c8e6
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/bash-5.3.20-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 302c7e2790144c571428a388e966ada451fbf2fdc97ed212faa916d1e99af2bb

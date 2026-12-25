@@ -1,5 +1,5 @@
 summary: A command-line tool to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/file-5.48-openbsd-7.9-amd64.release.tar.xz
-bin-sha: 5fb56288c5a2b2f0284c62eebcf427fcfe3859ecc6f26ab7783432906f30cd20
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/file-5.48-openbsd-7.9-amd64.release.tar.xz
+bin-sha: d86b13ac1bba6fb0fa1d5f0cc56c036ac1c27c4e0cf62501272bf8f60d79a73e

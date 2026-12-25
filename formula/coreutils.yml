@@ -1,5 +1,5 @@
 summary: GNU File, Shell, and Text utilities
 webpage: https://www.gnu.org/software/coreutils
 version: 9.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/coreutils-9.12-openbsd-7.9-amd64.release.tar.xz
-bin-sha: f9553363333a872e8bd13de1418a084a6121bb62516b537716bdceab37cc8d7c
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/coreutils-9.12-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 985c47978fee4d87b7b5ea9698641ac0141773c00a11111d1da7f3ea30b982ef

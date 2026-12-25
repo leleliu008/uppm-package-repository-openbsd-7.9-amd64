@@ -1,5 +1,5 @@
 summary: GNU implementation of the famous stream editor
 webpage: https://www.gnu.org/software/sed
 version: 4.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/gsed-4.10-openbsd-7.9-amd64.release.tar.xz
-bin-sha: cfc7bb26ee386de896ce98a2408d08af34e70c523f3b76dfa572b7a73f89c873
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/gsed-4.10-openbsd-7.9-amd64.release.tar.xz
+bin-sha: b29ee8a5168885359404bfb4e4a9a8745a394ebe42b5c329f28d4a84ab991722

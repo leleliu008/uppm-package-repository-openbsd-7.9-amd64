@@ -1,5 +1,5 @@
 summary: A command-line tool to covert SASS to CSS
 webpage: https://github.com/sass/sassc
 version: 3.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/sassc-3.6.2-openbsd-7.9-amd64.release.tar.xz
-bin-sha: 10bfda24d3ca53048fb3059760b3f67c6997f7d6feb2610ac3b51da8353327ac
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/sassc-3.6.2-openbsd-7.9-amd64.release.tar.xz
+bin-sha: cec17e422f5c5b3dec31e110cf2cd7da99aec12a82e2bcdafedb07d5fd9ea28b

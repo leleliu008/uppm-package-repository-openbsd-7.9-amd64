@@ -1,5 +1,5 @@
 summary: A command-line interface that brings github.com functionality to your terminal
 webpage: https://github.com/cli/cli
 version: 2.108.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/gh-2.108.0-openbsd-7.9-amd64.release.tar.xz
-bin-sha: 468e64231b4168192bc7f25189e402bde68169df77e0d7caaf653267f2e960b1
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/gh-2.108.0-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 4041818876a3c8496a4e2460e226b09768ff37572183cd55beae96b766c722f1

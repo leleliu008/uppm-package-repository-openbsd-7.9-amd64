@@ -1,5 +1,5 @@
 summary: C code prettifier
 webpage: https://www.gnu.org/software/indent
 version: 2.2.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.23/gindent-2.2.13-openbsd-7.9-amd64.release.tar.xz
-bin-sha: e22116223e45cc3a5309cf984e1c870ec8937fcc1d5d8f27828a1afce8872cb5
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.9-amd64/releases/download/2026.12.25/gindent-2.2.13-openbsd-7.9-amd64.release.tar.xz
+bin-sha: 3413d7cf8a9e1a8df73bc06eee8d4c9e7ac63899329826ca4b063c16052356d5
